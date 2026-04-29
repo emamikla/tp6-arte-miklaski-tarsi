@@ -15,8 +15,10 @@
         box-shadow: 5px 10px 5px lightgray;
         background-color: lightblue;
         border-radius: 100px;
-        width: 5%;
+        width: 8%;
         padding: 1%;
+        margin-left: 0.2%;
+        margin-right: 0.2%;
     
 
     }
@@ -37,14 +39,17 @@
         display: inline-block;
     }
 .form{
-    float: right;
-    margin-top: 15% ;
 }
 .Beneficios{
-    text-align: center;
     
 }
 .reseñas{
-text-align: center;
+}
+footer{
+    margin-top: 5%;
+    border-top: 1px solid black;
+}
+footer a img{
+    width: 8%;
 }
     
