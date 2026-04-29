@@ -1,0 +1,50 @@
+    *{
+        margin: 0;
+        padding: 1px;
+        
+    }
+    header h1{
+        text-align: center;
+    }
+    header nav ul li a {
+    text-decoration: none;
+        color: black;
+    }
+    header nav ul li  {
+        display: inline-block;
+        box-shadow: 5px 10px 5px lightgray;
+        background-color: lightblue;
+        border-radius: 100px;
+        width: 5%;
+        padding: 1%;
+    
+
+    }
+    header nav ul{
+    list-style: none;
+    text-align: center;
+    }
+    .cta {
+        
+        background-color: red;
+    }
+    .cta a{
+        color: white;
+    }
+     .imagen
+    {
+
+        display: inline-block;
+    }
+.form{
+    float: right;
+    margin-top: 15% ;
+}
+.Beneficios{
+    text-align: center;
+    
+}
+.reseñas{
+text-align: center;
+}
+    
